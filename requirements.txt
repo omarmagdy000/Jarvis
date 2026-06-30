@@ -1,0 +1,11 @@
+sounddevice
+numpy
+faster-whisper
+openwakeword
+ollama
+edge-tts
+playwright
+python-dotenv
+pyyaml
+google-genai
+pyautogui
